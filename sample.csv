@@ -1,0 +1,4 @@
+project,archived,empty_repo,repo_MB,lfs_MB,has_ci_file,has_submodules,mrs_open
+demo/api,false,false,1250,32,yes,yes,3
+demo/old,true,false,120,0,no,no,0
+demo/new,false,true,0,0,no,no,0
