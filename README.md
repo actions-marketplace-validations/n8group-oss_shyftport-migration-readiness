@@ -2,6 +2,12 @@
 
 Plan a move to GitHub from **GitLab.com**, **Azure DevOps Services** or **Bitbucket Cloud**. Run the same free Python tool in a terminal or a GitHub Actions job. It reads repository metadata and produces an aggregate Markdown report. No cloning, source updates or Shyftport account required.
 
+[GitHub Marketplace](https://github.com/marketplace/actions/shyftport-gitlab-migration-readiness) · [Try the sample CSV](sample.csv) · [Estimate your migration](https://shyftport.dev/en/calculator?utm_source=github&utm_medium=readme&utm_campaign=readiness)
+
+## Try it without credentials
+
+From the repository root, run `python3 assess.py sample.csv`. The sample contains three projects. One is archived, one is empty and one has a repository over 1 GiB with Git LFS data. Use the large repository to rehearse transfer and verification before estimating a batch.
+
 ## Run locally
 
 Use Python 3.10 or later. From a checkout run `python3 assess.py --help` or install the CLI in a virtual environment.
@@ -53,10 +59,6 @@ The job summary and log contain aggregate counts. The `report` output points to 
 ## Offline GitLab inventory
 
 CSV mode needs no API token. Use it with [GitLab Discovery](https://github.com/n8group-oss/gl_discovery) or a compatible export. Keep real inventory files private.
-
-## Try it locally
-
-With Python 3.10 or later, run `python3 assess.py sample.csv` from this repository. The three synthetic projects include one archived project, one empty project and one active repository with LFS and open reviews. Run `python3 -m unittest` to check both input formats.
 
 ## CSV workflow
 
